@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Silver 'F' (Reduced size and shifted down) -->
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M35,35 h32 v6 h-26 v12 h22 v6 h-22 v24 h-6 z" />
+
+    <!-- Star in top right -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M79,19 l2,6 h6 l-5,4 l2,6 l-5,-4 l-5,4 l2,-6 l-5,-4 h6 z" />
+
+</vector>
